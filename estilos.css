@@ -106,3 +106,6 @@ p{color:#e6e6ea}
 .order-fab:hover .hand{filter:brightness(1.08);box-shadow:0 6px 18px rgba(0,0,0,.55),0 0 18px rgba(212,158,46,.6)}
 .order-fab:focus-visible{outline:2px solid var(--blue);outline-offset:4px;border-radius:12px}
 @media(max-width:560px){.order-fab{right:10px;bottom:10px}.order-fab .msg{font-size:10px;max-width:130px}.order-fab .hand{width:42px;height:42px;font-size:20px}}
+
+/* --- flecha de los desplegables, con margen interior --- */
+.controls select{-webkit-appearance:none;appearance:none;padding-right:46px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1.5l6 6 6-6' fill='none' stroke='%23D49E2E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 18px center;background-size:14px 9px;cursor:pointer}
