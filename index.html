@@ -866,7 +866,6 @@ p{color:#e6e6ea}
           <ul class="facts" id="m-facts"></ul>
           <p class="smallnote" id="m-note"></p>
           <div class="actions">
-            <button class="btn" id="m-copy" type="button">Copiar referencia</button>
             <button class="btn alt" id="m-back" type="button">Ver otros productos</button>
           </div>
         </div>
@@ -968,7 +967,6 @@ p{color:#e6e6ea}
       f.facts.forEach(t => { const li = document.createElement('li'); li.textContent = t; $('#m-facts').appendChild(li); });
       $('#m-note').textContent = f.note; $('#m-note').style.display = f.note ? '' : 'none';
       $('#m-foot').textContent = f.foot;
-      $('#m-copy').textContent = 'Copiar referencia';
       copiaTxt = f.copy;
       modal.classList.add('open'); modal.setAttribute('aria-hidden', 'false');
       modal.scrollTop = 0; document.body.style.overflow = 'hidden';
@@ -987,11 +985,6 @@ p{color:#e6e6ea}
     $('#m-back').addEventListener('click', cerrarFicha);
     modal.addEventListener('click', e => { if (e.target === modal) cerrarFicha(); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape') cerrarFicha(); });
-    $('#m-copy').addEventListener('click', () => {
-      const ok = () => { $('#m-copy').textContent = 'Referencia copiada'; };
-      if (navigator.clipboard) navigator.clipboard.writeText(copiaTxt).then(ok).catch(() => prompt('Copia la referencia', copiaTxt));
-      else prompt('Copia la referencia', copiaTxt);
-    });
     if (location.hash.startsWith('#ficha-')) abrirFicha(location.hash.slice(7));
   </script>
   <a class="order-fab" href="https://forms.gle/ambXwxibeqfEpbhJA" target="_blank" rel="noopener" aria-label="Si quieres ordenar, hazlo aquí (abre el formulario)"><span class="msg">¿Quieres ordenar? Hazlo aquí</span><span class="hand" aria-hidden="true">👆</span></a>
